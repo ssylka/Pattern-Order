@@ -1,0 +1,14 @@
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\bin\Debug\net8.0\PatterOrder.exe
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\bin\Debug\net8.0\PatterOrder.deps.json
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\bin\Debug\net8.0\PatterOrder.runtimeconfig.json
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\bin\Debug\net8.0\PatterOrder.dll
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\bin\Debug\net8.0\PatterOrder.pdb
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\obj\Debug\net8.0\PatterOrder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\obj\Debug\net8.0\PatterOrder.AssemblyInfoInputs.cache
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\obj\Debug\net8.0\PatterOrder.AssemblyInfo.cs
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\obj\Debug\net8.0\PatterOrder.csproj.CoreCompileInputs.cache
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\obj\Debug\net8.0\PatterOrder.dll
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\obj\Debug\net8.0\refint\PatterOrder.dll
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\obj\Debug\net8.0\PatterOrder.pdb
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\obj\Debug\net8.0\PatterOrder.genruntimeconfig.cache
+C:\Users\Стас\Desktop\Паттерны\Команда\PatterOrder\PatterOrder\obj\Debug\net8.0\ref\PatterOrder.dll

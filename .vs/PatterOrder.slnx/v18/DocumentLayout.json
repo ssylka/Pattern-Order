@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|c:\\users\\\u0441\u0442\u0430\u0441\\desktop\\\u043F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043A\u043E\u043C\u0430\u043D\u0434\u0430\\patterorder\\patterorder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|solutionrelative:patterorder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|c:\\users\\\u0441\u0442\u0430\u0441\\desktop\\\u043F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043A\u043E\u043C\u0430\u043D\u0434\u0430\\patterorder\\patterorder\\changedishcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|solutionrelative:patterorder\\changedishcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|c:\\users\\\u0441\u0442\u0430\u0441\\desktop\\\u043F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043A\u043E\u043C\u0430\u043D\u0434\u0430\\patterorder\\patterorder\\kitchen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|solutionrelative:patterorder\\kitchen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|c:\\users\\\u0441\u0442\u0430\u0441\\desktop\\\u043F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043A\u043E\u043C\u0430\u043D\u0434\u0430\\patterorder\\patterorder\\waiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|solutionrelative:patterorder\\waiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|c:\\users\\\u0441\u0442\u0430\u0441\\desktop\\\u043F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043A\u043E\u043C\u0430\u043D\u0434\u0430\\patterorder\\patterorder\\preparedishcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|solutionrelative:patterorder\\preparedishcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|c:\\users\\\u0441\u0442\u0430\u0441\\desktop\\\u043F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043A\u043E\u043C\u0430\u043D\u0434\u0430\\patterorder\\patterorder\\canceldishcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85879543-9508-4DB6-98F6-310B2847898A}|PatterOrder\\PatterOrder.csproj|solutionrelative:patterorder\\canceldishcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 317,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 83,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\Program.cs",
+              "RelativeDocumentMoniker": "PatterOrder\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\Program.cs",
+              "RelativeToolTip": "PatterOrder\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T09:25:39.993Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChangeDishCommand.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\ChangeDishCommand.cs",
+              "RelativeDocumentMoniker": "PatterOrder\\ChangeDishCommand.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\ChangeDishCommand.cs",
+              "RelativeToolTip": "PatterOrder\\ChangeDishCommand.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T13:47:30.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Kitchen.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\Kitchen.cs",
+              "RelativeDocumentMoniker": "PatterOrder\\Kitchen.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\Kitchen.cs",
+              "RelativeToolTip": "PatterOrder\\Kitchen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T13:39:49.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Waiter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\Waiter.cs",
+              "RelativeDocumentMoniker": "PatterOrder\\Waiter.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\Waiter.cs",
+              "RelativeToolTip": "PatterOrder\\Waiter.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T13:40:44.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CancelDishCommand.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\CancelDishCommand.cs",
+              "RelativeDocumentMoniker": "PatterOrder\\CancelDishCommand.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\CancelDishCommand.cs",
+              "RelativeToolTip": "PatterOrder\\CancelDishCommand.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T13:45:01.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PrepareDishCommand.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\PrepareDishCommand.cs",
+              "RelativeDocumentMoniker": "PatterOrder\\PrepareDishCommand.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\\Desktop\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430\\PatterOrder\\PatterOrder\\PrepareDishCommand.cs",
+              "RelativeToolTip": "PatterOrder\\PrepareDishCommand.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T13:41:47.094Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
